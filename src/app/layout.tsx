@@ -56,6 +56,9 @@ export const metadata: Metadata = {
   keywords: ['Frontend Systems', 'Interface Architecture', 'Data Analytics', 'Swiss Rationalism', 'React', 'Next.js'],
   authors: [{ name: siteConfig.name }],
   creator: siteConfig.name,
+  verification: {
+    google: 'Z1l9f0EfGuK_gbh4I1XA_ruWwe_3sblYmgax97d9ltY',
+  },
   metadataBase: new URL(siteConfig.url),
   openGraph: {
     type: 'website',
